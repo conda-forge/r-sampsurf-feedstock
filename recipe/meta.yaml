@@ -3,7 +3,7 @@
 
 package:
   name: r-sampsurf
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 63deaaed014dac52e855c7b620ade058cc1887eef984a5536c6083dfb36b56b8
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
